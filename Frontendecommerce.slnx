@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Adminportal/Adminportal.csproj" />
+  <Project Path="Userportal/Userportal.csproj" />
+</Solution>
